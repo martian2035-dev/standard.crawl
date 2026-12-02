@@ -2,8 +2,8 @@
   "version": 1,
   "campaign": "2026-12",
   "created_at": "2026-12-02 23:46:53+0800",
-  "updated_at": "2026-12-03 03:48:45+0800",
-  "chunks": 4,
+  "updated_at": "2026-12-03 04:49:27+0800",
+  "chunks": 5,
   "tasks": {
     "national:1": {
       "page": 125,
@@ -28,26 +28,26 @@
       "updated_at": "2026-12-03 03:47:53+0800"
     },
     "national:3": {
-      "page": 5,
+      "page": 21,
       "total_pages": 21,
-      "finished": false,
-      "pages_fetched": 5,
+      "finished": true,
+      "pages_fetched": 21,
       "rows_added": 37,
       "failures": 0,
       "skipped_pages": [],
       "last_error": "",
-      "updated_at": "2026-12-03 03:48:42+0800"
+      "updated_at": "2026-12-03 03:52:22+0800"
     },
     "industry": {
-      "page": 0,
-      "total_pages": null,
+      "page": 280,
+      "total_pages": 2406,
       "finished": false,
-      "pages_fetched": 0,
-      "rows_added": 0,
+      "pages_fetched": 280,
+      "rows_added": 1031,
       "failures": 0,
       "skipped_pages": [],
       "last_error": "",
-      "updated_at": ""
+      "updated_at": "2026-12-03 04:49:24+0800"
     },
     "local": {
       "page": 0,
