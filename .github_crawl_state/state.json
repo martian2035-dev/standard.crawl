@@ -2,8 +2,8 @@
   "version": 1,
   "campaign": "2026-12",
   "created_at": "2026-12-02 23:46:53+0800",
-  "updated_at": "2026-12-03 04:49:27+0800",
-  "chunks": 5,
+  "updated_at": "2026-12-03 05:50:05+0800",
+  "chunks": 6,
   "tasks": {
     "national:1": {
       "page": 125,
@@ -39,15 +39,15 @@
       "updated_at": "2026-12-03 03:52:22+0800"
     },
     "industry": {
-      "page": 280,
+      "page": 579,
       "total_pages": 2406,
       "finished": false,
-      "pages_fetched": 280,
+      "pages_fetched": 579,
       "rows_added": 1031,
       "failures": 0,
       "skipped_pages": [],
       "last_error": "",
-      "updated_at": "2026-12-03 04:49:24+0800"
+      "updated_at": "2026-12-03 05:50:02+0800"
     },
     "local": {
       "page": 0,
