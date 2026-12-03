@@ -1,16 +1,14 @@
 {
   "campaign": "2026-12",
-  "chunk": 16,
-  "finished": false,
-  "reason": "budget",
-  "next_action": "crawl",
-  "pages_this_run": 291,
+  "chunk": 17,
+  "finished": true,
+  "reason": "finished",
+  "next_action": "build",
+  "pages_this_run": 635,
   "rows_added_this_run": 0,
-  "rows_updated_this_run": 401,
-  "elapsed_seconds": 3604.2,
-  "remaining_tasks": [
-    "local"
-  ],
+  "rows_updated_this_run": 472,
+  "elapsed_seconds": 3004.1,
+  "remaining_tasks": [],
   "tasks": {
     "national:1": {
       "page": 125,
@@ -57,15 +55,15 @@
       "updated_at": "2026-12-03 10:18:10+0800"
     },
     "local": {
-      "page": 1738,
+      "page": 2373,
       "total_pages": 2373,
-      "finished": false,
-      "pages_fetched": 1738,
+      "finished": true,
+      "pages_fetched": 2373,
       "rows_added": 222,
       "failures": 0,
       "skipped_pages": [],
       "last_error": "",
-      "updated_at": "2026-12-03 15:56:09+0800"
+      "updated_at": "2026-12-03 16:46:59+0800"
     },
     "engineering": {
       "page": 0,
@@ -79,5 +77,5 @@
       "updated_at": ""
     }
   },
-  "generated_at": "2026-12-03 15:56:13+0800"
+  "generated_at": "2026-12-03 16:46:59+0800"
 }
