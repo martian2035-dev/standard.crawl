@@ -1,23 +1,23 @@
 {
-  "queried_this_run": 3,
-  "confirmed_this_run": 1,
-  "requests_this_run": 8,
+  "queried_this_run": 1,
+  "confirmed_this_run": 0,
+  "requests_this_run": 2,
   "unqueried_count": 0,
   "stop_reason": "Batch complete",
-  "generated_at": "2026-11-05T14:57:24+08:00",
+  "generated_at": "2026-12-05T18:19:32+08:00",
   "pending_count": 0,
   "original_sha256": "932e13f75b99b93cb94d20528a06e1c0857749de23b2e170d03170ab7f2b06c7",
-  "query_sha256": "d38a442207002262d9603cb0614c27c7cf8874804d93508cbfa20018f3ab2728",
-  "baseline_built_at": "2026-11-05 08:55:08+0800",
+  "query_sha256": "231b68890d256d93acf7d9cc46be8e76d84ccb17f42e117ed07b9bb085ef46c3",
+  "baseline_built_at": "2026-12-05 10:28:07+0800",
   "source_policy": "official-first fallback",
   "delay_seconds": 5.0,
   "chunks": 29,
   "auto_continue": false,
   "task_status": "All supported entries processed (unconfirmed results need review)",
   "processed_count": 1641,
-  "confirmed_count": 633,
+  "confirmed_count": 712,
   "paused_hosts": [
     "openstd.samr.gov.cn"
   ],
-  "campaign": "2026-11"
+  "campaign": "2026-12"
 }
